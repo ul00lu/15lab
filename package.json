@@ -1,0 +1,17 @@
+{
+  "name": "topic15-node",
+  "version": "1.0.0",
+  "description": "Тема 15: система регистрации пользователей на Node.js и PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "init-db": "node init-db.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "pg": "^8.23.1"
+  }
+}
